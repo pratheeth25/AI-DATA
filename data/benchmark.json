@@ -1,0 +1,206 @@
+{
+  "results": [
+    {
+      "model": "qwen2.5:0.5b",
+      "task": "Exact duplicate rows. Use * as column.",
+      "seconds": 5.69,
+      "valid": true,
+      "correct": false
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "task": "Surrounding spaces in supplier_name.",
+      "seconds": 4.836,
+      "valid": true,
+      "correct": false
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "task": "Mixed date formats in order_date.",
+      "seconds": 3.462,
+      "valid": true,
+      "correct": false
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "task": "total_amount differs from quantity times unit_price.",
+      "seconds": 3.037,
+      "valid": true,
+      "correct": false
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "task": "Flag unusual rows for review. Use * as column.",
+      "seconds": 2.995,
+      "valid": true,
+      "correct": false
+    },
+    {
+      "model": "llama3.2:3b",
+      "task": "Exact duplicate rows. Use * as column.",
+      "seconds": 20.167,
+      "valid": true,
+      "correct": true
+    },
+    {
+      "model": "llama3.2:3b",
+      "task": "Surrounding spaces in supplier_name.",
+      "seconds": 15.49,
+      "valid": true,
+      "correct": true
+    },
+    {
+      "model": "llama3.2:3b",
+      "task": "Mixed date formats in order_date.",
+      "seconds": 17.661,
+      "valid": true,
+      "correct": true
+    },
+    {
+      "model": "llama3.2:3b",
+      "task": "total_amount differs from quantity times unit_price.",
+      "seconds": 19.428,
+      "valid": true,
+      "correct": true
+    },
+    {
+      "model": "llama3.2:3b",
+      "task": "Flag unusual rows for review. Use * as column.",
+      "seconds": 15.11,
+      "valid": true,
+      "correct": true
+    }
+  ],
+  "history": [
+    {
+      "time": "2026-12-18T13:27:22",
+      "model": "qwen2.5:0.5b",
+      "route": "Manual selection",
+      "task": "Recommendation",
+      "success": true,
+      "valid": true,
+      "error": "",
+      "response": "{\n  \"operation\": \"deduplicate\",\n  \"column\": \"records\",\n  \"explanation\": \"Remove duplicate records.\",\n  \"risk\": \"high\"\n}",
+      "input_tokens": 120,
+      "output_tokens": 36,
+      "seconds": 5.69
+    },
+    {
+      "time": "2026-12-18T13:27:28",
+      "model": "qwen2.5:0.5b",
+      "route": "Manual selection",
+      "task": "Recommendation",
+      "success": true,
+      "valid": true,
+      "error": "",
+      "response": "{\n  \"operation\": \"deduplicate\",\n  \"column\": \"supplier_name\",\n  \"explanation\": \"Remove duplicate records.\",\n  \"risk\": \"medium\"\n}",
+      "input_tokens": 118,
+      "output_tokens": 39,
+      "seconds": 4.836
+    },
+    {
+      "time": "2026-12-18T13:27:33",
+      "model": "qwen2.5:0.5b",
+      "route": "Manual selection",
+      "task": "Recommendation",
+      "success": true,
+      "valid": true,
+      "error": "",
+      "response": "{\n  \"operation\": \"deduplicate\",\n  \"column\": \"date\",\n  \"explanation\": \"Remove duplicate records based on the 'date' column.\",\n  \"risk\": \"medium\"\n}",
+      "input_tokens": 118,
+      "output_tokens": 45,
+      "seconds": 3.462
+    },
+    {
+      "time": "2026-12-18T13:27:36",
+      "model": "qwen2.5:0.5b",
+      "route": "Manual selection",
+      "task": "Recommendation",
+      "success": true,
+      "valid": true,
+      "error": "",
+      "response": "{\n  \"operation\": \"deduplicate\",\n  \"column\": \"total_amount\",\n  \"explanation\": \"Remove duplicate records based on the total amount.\",\n  \"risk\": \"medium\"\n}",
+      "input_tokens": 120,
+      "output_tokens": 45,
+      "seconds": 3.037
+    },
+    {
+      "time": "2026-12-18T13:27:39",
+      "model": "qwen2.5:0.5b",
+      "route": "Manual selection",
+      "task": "Recommendation",
+      "success": true,
+      "valid": true,
+      "error": "",
+      "response": "{\n  \"operation\": \"deduplicate\",\n  \"column\": \"records\",\n  \"explanation\": \"Remove duplicate records.\",\n  \"risk\": \"medium\"\n}",
+      "input_tokens": 122,
+      "output_tokens": 39,
+      "seconds": 2.995
+    },
+    {
+      "time": "2026-12-18T13:27:42",
+      "model": "llama3.2:3b",
+      "route": "Manual selection",
+      "task": "Recommendation",
+      "success": true,
+      "valid": true,
+      "error": "",
+      "response": "{\n  \"operation\": \"deduplicate\",\n  \"column\": \"*\",\n  \"explanation\": \"Remove duplicate rows from the dataset\",\n  \"risk\": \"low\"\n}",
+      "input_tokens": 131,
+      "output_tokens": 38,
+      "seconds": 20.167
+    },
+    {
+      "time": "2026-12-18T13:28:02",
+      "model": "llama3.2:3b",
+      "route": "Manual selection",
+      "task": "Recommendation",
+      "success": true,
+      "valid": true,
+      "error": "",
+      "response": "{\n  \"operation\": \"trim\",\n  \"column\": \"supplier_name\",\n  \"explanation\": \"Remove leading and trailing whitespace from supplier names.\",\n  \"risk\": \"high\"\n}",
+      "input_tokens": 129,
+      "output_tokens": 41,
+      "seconds": 15.49
+    },
+    {
+      "time": "2026-12-18T13:28:18",
+      "model": "llama3.2:3b",
+      "route": "Manual selection",
+      "task": "Recommendation",
+      "success": true,
+      "valid": true,
+      "error": "",
+      "response": "{\n  \"operation\": \"standardize_date\",\n  \"column\": \"order_date\",\n  \"explanation\": \"Converts mixed date formats to a standard format for analysis.\",\n  \"risk\": \"medium\"\n}",
+      "input_tokens": 129,
+      "output_tokens": 47,
+      "seconds": 17.661
+    },
+    {
+      "time": "2026-12-18T13:28:35",
+      "model": "llama3.2:3b",
+      "route": "Manual selection",
+      "task": "Recommendation",
+      "success": true,
+      "valid": true,
+      "error": "",
+      "response": "{\n  \"operation\": \"recalculate\",\n  \"column\": \"total_amount\",\n  \"explanation\": \"Calculate total amount based on quantity and unit_price\",\n  \"risk\": \"medium\"\n}",
+      "input_tokens": 131,
+      "output_tokens": 43,
+      "seconds": 19.428
+    },
+    {
+      "time": "2026-12-18T13:28:55",
+      "model": "llama3.2:3b",
+      "route": "Manual selection",
+      "task": "Recommendation",
+      "success": true,
+      "valid": true,
+      "error": "",
+      "response": "{\n  \"operation\": \"flag\",\n  \"column\": \"*\",\n  \"explanation\": \"Identify and review unusual rows for data quality issues\",\n  \"risk\": \"high\"\n}",
+      "input_tokens": 133,
+      "output_tokens": 40,
+      "seconds": 15.11
+    }
+  ]
+}
